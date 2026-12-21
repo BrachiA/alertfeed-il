@@ -1,0 +1,787 @@
+{
+    "type": "bundle",
+    "id": "bundle--5c00476e-d51d-5399-ad73-bf0844ff9432",
+    "objects": [
+        {
+            "type": "identity",
+            "spec_version": "2.1",
+            "id": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-22T00:00:00.000Z",
+            "modified": "2026-12-22T00:00:00.000Z",
+            "name": "alertfeed-il (unofficial converter of CERT-IL alerts)",
+            "identity_class": "system"
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "Phishing",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1566/",
+                    "external_id": "T1566"
+                }
+            ],
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "Spearphishing Attachment",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1566/001/",
+                    "external_id": "T1566.001"
+                }
+            ],
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "Spearphishing Link",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1566/002/",
+                    "external_id": "T1566.002"
+                }
+            ],
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "Data Encrypted for Impact",
+            "external_references": [
+                {
+                    "source_name": "mitre-attack",
+                    "url": "https://attack.mitre.org/techniques/T1486/",
+                    "external_id": "T1486"
+                }
+            ],
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "url: https://secure-update.example/login?id=7",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[url:value = 'https://secure-update.example/login?id=7']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--dfd90110-b0f6-5d76-8701-4ec4eb73f71b",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--89c3bbd9-5489-5242-b5ac-c8f327016360",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--f61ca74d-99f6-57e6-8724-c28e1eeadff6",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5bf578c0-08cf-56a8-9617-e67755371156",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "email: hr-update@payroll-portal.test",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[email-addr:value = 'hr-update@payroll-portal.test']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--98768afe-c2d2-58f4-8a54-612dec424e3b",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ef90758e-54dd-54d5-af78-1071b351cc4c",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--60dac15c-a43b-5a34-b7f4-518f6d497a3f",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--84eb1daf-f2e3-5131-91a4-80f65801e85b",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "ipv4: 203.0.113.45",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv4-addr:value = '203.0.113.45']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5f28dccd-fe4d-5f15-9015-c61ede8e9665",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--cc65fc5c-09d5-5b34-bb48-35fe16ad64f5",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--59fa21d7-7b2c-54c0-844f-2049d00b14d4",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ad5875fb-5dad-5359-9d6c-7e3690ef11db",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "ipv6: 2001:db8::bad:1",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[ipv6-addr:value = '2001:db8::bad:1']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--a8e7a036-8177-51be-8f44-3bdb631a7521",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--ebc0651b-193c-57cf-97f4-5ff109f1d300",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--13c52cc4-81b3-560a-8cc8-3be55a536dbd",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--67440876-d146-5f99-86b0-5d611ab9f2c6",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "domain: payroll-portal.test",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value = 'payroll-portal.test']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--13f75139-70cd-50e8-824b-119ccd2bfb58",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--b30fa2ef-c744-578a-aab5-1537158405e0",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--e9c08288-4172-574f-8a6b-4d20254a3c64",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--5a6f945c-4428-524f-b40c-65f5b574f99f",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "domain: www.malware-cdn.test",
+            "description": "From CERT-IL alert W-9001. label order fixed (RTL extraction)",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[domain-name:value = 'www.malware-cdn.test']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--867699fb-fb13-502d-98ab-899dec40346c",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--260984a3-1ea2-5c36-9603-7ec38eea5fec",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--0497f984-d098-5de2-9e3d-7675e6a08ebb",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--0c9117c0-978f-5f7f-9d0d-d82dfa836e5d",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "sha256: 9f2b5c3a7d1e4f6081a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.'SHA-256' = '9f2b5c3a7d1e4f6081a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--edd6887f-0da7-5eea-b1b5-8fc04e1cba81",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--88ad0d9e-bd59-5698-b327-c6b96aa2c0b5",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--cc173873-bbae-52e4-b9b0-b5ff6c168622",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--d131385e-631f-5e02-9c47-792b70e4766c",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "indicator",
+            "spec_version": "2.1",
+            "id": "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "md5: 5d41402abc4b2a76b9719d911017c592",
+            "description": "From CERT-IL alert W-9001.",
+            "indicator_types": [
+                "malicious-activity"
+            ],
+            "pattern": "[file:hashes.MD5 = '5d41402abc4b2a76b9719d911017c592']",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "pattern_type": "stix",
+            "pattern_version": "2.1",
+            "valid_from": "2026-12-14T00:00:00Z"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--beacbce7-6dc6-5a8b-a6e4-cba153a17e14",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+            "target_ref": "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--c668c9c8-7224-5f9a-8574-dbcc834d7e67",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+            "target_ref": "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--1b733374-ee02-532d-94f1-64a048dc749f",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+            "target_ref": "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--35a227a1-2358-530a-a9d0-bc0e32abce3f",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "relationship_type": "indicates",
+            "source_ref": "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+            "target_ref": "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--c0db5524-f14b-5c2f-a199-438a801acd68",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "CVE-2026-12345",
+            "external_references": [
+                {
+                    "source_name": "cve",
+                    "external_id": "CVE-2026-12345"
+                }
+            ],
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ]
+        },
+        {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--86c842d6-617f-5130-8cdb-aabc9bf9af1b",
+            "created_by_ref": "identity--b04b628f-2c89-5485-9853-e1c01b1353ce",
+            "created": "2026-12-14T00:00:00.000Z",
+            "modified": "2026-12-14T00:00:00.000Z",
+            "name": "\u05e7\u05de\u05e4\u05d9\u05d9\u05df \u05e4\u05d9\u05e9\u05d9\u05e0\u05d2 \u05d5\u05db\u05d5\u05e4\u05e8\u05d4 \u05e0\u05d2\u05d3 \u05d0\u05e8\u05d2\u05d5\u05e0\u05d9\u05dd \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc (\u05d4\u05ea\u05e8\u05e2\u05d4 \u05dc\u05d3\u05d5\u05d2\u05de\u05d4, \u05dc\u05d0 \u05d0\u05de\u05d9\u05ea\u05d9\u05ea)",
+            "description": "\u05d6\u05d5\u05d4\u05d4 \u05e7\u05de\u05e4\u05d9\u05d9\u05df \u05e9\u05dc \u05e7\u05d1\u05d5\u05e6\u05ea \u05ea\u05e7\u05d9\u05e4\u05d4 \u05d0\u05e0\u05d8\u05d9-\u05d9\u05e9\u05e8\u05d0\u05dc\u05d9\u05ea \u05d4\u05de\u05e9\u05dc\u05d1\u05ea \u05d4\u05d5\u05d3\u05e2\u05d5\u05ea \u05e4\u05d9\u05e9\u05d9\u05e0\u05d2 \u05e2\u05dd \u05e7\u05d9\u05e9\u05d5\u05e8 \u05d6\u05d3\u05d5\u05e0\u05d9 \u05d5\u05d4\u05e4\u05e6\u05ea \u05db\u05d5\u05e4\u05e8\u05d4.",
+            "report_types": [
+                "threat-report"
+            ],
+            "published": "2026-12-14T00:00:00Z",
+            "object_marking_refs": [
+                "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+            ],
+            "object_refs": [
+                "attack-pattern--90d7494c-c490-5636-94f1-92e35af7dd12",
+                "attack-pattern--5931498d-5cbe-5497-87ce-ba1ae70a4999",
+                "attack-pattern--e4e5ad1b-9ec8-5e75-867b-73a945cb495e",
+                "attack-pattern--648d46a2-ed79-546e-b319-9d369abb5e33",
+                "indicator--13c659d7-d8c5-57c1-bf7e-fa8b2ac5a08a",
+                "relationship--dfd90110-b0f6-5d76-8701-4ec4eb73f71b",
+                "relationship--89c3bbd9-5489-5242-b5ac-c8f327016360",
+                "relationship--f61ca74d-99f6-57e6-8724-c28e1eeadff6",
+                "relationship--5bf578c0-08cf-56a8-9617-e67755371156",
+                "indicator--02369848-6a76-51c1-9531-871c991ff3e4",
+                "relationship--98768afe-c2d2-58f4-8a54-612dec424e3b",
+                "relationship--ef90758e-54dd-54d5-af78-1071b351cc4c",
+                "relationship--60dac15c-a43b-5a34-b7f4-518f6d497a3f",
+                "relationship--84eb1daf-f2e3-5131-91a4-80f65801e85b",
+                "indicator--de3900dd-c974-521f-879f-0d8cb1445849",
+                "relationship--5f28dccd-fe4d-5f15-9015-c61ede8e9665",
+                "relationship--cc65fc5c-09d5-5b34-bb48-35fe16ad64f5",
+                "relationship--59fa21d7-7b2c-54c0-844f-2049d00b14d4",
+                "relationship--ad5875fb-5dad-5359-9d6c-7e3690ef11db",
+                "indicator--14564555-88ad-5bf9-8f64-2030d4d3ae2b",
+                "relationship--a8e7a036-8177-51be-8f44-3bdb631a7521",
+                "relationship--ebc0651b-193c-57cf-97f4-5ff109f1d300",
+                "relationship--13c52cc4-81b3-560a-8cc8-3be55a536dbd",
+                "relationship--67440876-d146-5f99-86b0-5d611ab9f2c6",
+                "indicator--9e248ac9-b012-545f-9f07-fd712d1c0dfa",
+                "relationship--13f75139-70cd-50e8-824b-119ccd2bfb58",
+                "relationship--b30fa2ef-c744-578a-aab5-1537158405e0",
+                "relationship--e9c08288-4172-574f-8a6b-4d20254a3c64",
+                "relationship--5a6f945c-4428-524f-b40c-65f5b574f99f",
+                "indicator--86572dd7-1bfc-5dce-965d-a9837e088a20",
+                "relationship--867699fb-fb13-502d-98ab-899dec40346c",
+                "relationship--260984a3-1ea2-5c36-9603-7ec38eea5fec",
+                "relationship--0497f984-d098-5de2-9e3d-7675e6a08ebb",
+                "relationship--0c9117c0-978f-5f7f-9d0d-d82dfa836e5d",
+                "indicator--4b56be25-5feb-52ba-a64e-51e8395c2a92",
+                "relationship--edd6887f-0da7-5eea-b1b5-8fc04e1cba81",
+                "relationship--88ad0d9e-bd59-5698-b327-c6b96aa2c0b5",
+                "relationship--cc173873-bbae-52e4-b9b0-b5ff6c168622",
+                "relationship--d131385e-631f-5e02-9c47-792b70e4766c",
+                "indicator--90c9d62b-4666-5ed8-b986-598e6fdfde9e",
+                "relationship--beacbce7-6dc6-5a8b-a6e4-cba153a17e14",
+                "relationship--c668c9c8-7224-5f9a-8574-dbcc834d7e67",
+                "relationship--1b733374-ee02-532d-94f1-64a048dc749f",
+                "relationship--35a227a1-2358-530a-a9d0-bc0e32abce3f",
+                "vulnerability--c0db5524-f14b-5c2f-a199-438a801acd68"
+            ],
+            "external_references": [
+                {
+                    "source_name": "CERT-IL",
+                    "external_id": "W-9001"
+                }
+            ]
+        }
+    ]
+}

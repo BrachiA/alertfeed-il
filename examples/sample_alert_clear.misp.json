@@ -1,0 +1,104 @@
+{
+  "Event": {
+    "uuid": "fb4579f2-306a-5f96-a05a-9c72b8071fdf",
+    "info": "קמפיין פישינג וכופרה נגד ארגונים בישראל (התרעה לדוגמה, לא אמיתית)",
+    "date": "2026-12-14",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "distribution": "3",
+    "Orgc": {
+      "name": "alertfeed-il (unofficial converter of CERT-IL alerts)"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear"
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Phishing - T1566\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Spearphishing Attachment - T1566.001\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Spearphishing Link - T1566.002\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Data Encrypted for Impact - T1486\""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "7c520ab6-3b05-56c7-82b7-2f8bd9e3e556",
+        "type": "url",
+        "category": "Network activity",
+        "value": "https://secure-update.example/login?id=7",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "d513dede-fce5-5c4b-b5f7-4e426c0a50ba",
+        "type": "email-src",
+        "category": "Payload delivery",
+        "value": "hr-update@payroll-portal.test",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "3a35e02e-4504-540c-99c7-1f49fec449c9",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "203.0.113.45",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "24e333af-1fe9-5a45-8950-9e95660ac915",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2001:db8::bad:1",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "d7f1bed0-0807-50e3-a161-520698a10397",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "payroll-portal.test",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "5aad7b46-338e-558e-81b0-06b8b59f33fb",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "www.malware-cdn.test",
+        "to_ids": true,
+        "comment": "label order fixed (RTL extraction)"
+      },
+      {
+        "uuid": "d0d7c5c0-99dd-55f5-afe7-c5f9bffb9792",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "9f2b5c3a7d1e4f6081a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "70afedaf-b522-51c2-b307-7754c9bf80d0",
+        "type": "md5",
+        "category": "Payload delivery",
+        "value": "5d41402abc4b2a76b9719d911017c592",
+        "to_ids": true,
+        "comment": ""
+      },
+      {
+        "uuid": "c72625b1-1b30-55db-9b45-bb3f0c5caef9",
+        "type": "vulnerability",
+        "category": "External analysis",
+        "value": "CVE-2026-12345",
+        "to_ids": false,
+        "comment": ""
+      }
+    ]
+  }
+}

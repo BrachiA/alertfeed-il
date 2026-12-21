@@ -1,0 +1,79 @@
+{
+  "alert_id": "W-9001",
+  "title": "קמפיין פישינג וכופרה נגד ארגונים בישראל (התרעה לדוגמה, לא אמיתית)",
+  "published": "2026-12-14",
+  "tlp": "CLEAR",
+  "source": "sample_alert_clear.txt",
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://secure-update.example/login?id=7",
+      "note": ""
+    },
+    {
+      "type": "email",
+      "value": "hr-update@payroll-portal.test",
+      "note": ""
+    },
+    {
+      "type": "ipv4",
+      "value": "203.0.113.45",
+      "note": ""
+    },
+    {
+      "type": "ipv6",
+      "value": "2001:db8::bad:1",
+      "note": ""
+    },
+    {
+      "type": "domain",
+      "value": "payroll-portal.test",
+      "note": ""
+    },
+    {
+      "type": "domain",
+      "value": "www.malware-cdn.test",
+      "note": "label order fixed (RTL extraction)"
+    },
+    {
+      "type": "sha256",
+      "value": "9f2b5c3a7d1e4f6081a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708",
+      "note": ""
+    },
+    {
+      "type": "md5",
+      "value": "5d41402abc4b2a76b9719d911017c592",
+      "note": ""
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-12345",
+      "note": ""
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "keyword": "פישינג"
+    },
+    {
+      "id": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "keyword": "קובץ מצורף"
+    },
+    {
+      "id": "T1566.002",
+      "name": "Spearphishing Link",
+      "keyword": "קישור זדוני"
+    },
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "keyword": "כופרה"
+    }
+  ],
+  "warnings": [
+    "Some domains were extracted in reverse label order (common in Hebrew PDFs) and were fixed. IP addresses in the same document may also be affected: verify them against the original."
+  ]
+}
